@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analizador de Contraseñas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+  <div class="container">
+    <h1>Password Analyzer</h1>
+    <p class="subtitle">Comprueba la fortaleza de tu contraseña y si ha sido filtrada.</p>
+
+    <div class="input-group">
+      <input id="passwordInput" type="password" placeholder="Introduce tu contraseña..." />
+      <button id="toggleVisibility" title="Mostrar u ocultar contraseña">
+        <i class="fa-solid fa-eye"></i>
+      </button>
+    </div>
+
+    <button id="checkBtn">Analizar seguridad</button>
+
+    <div id="loading" class="loading hidden">Analizando...</div>
+
+    <div id="result" class="result"></div>
+    <div id="suggestions" class="suggestions"></div>
+    <div id="hibpResult" class="hibp-result"></div>
+  </div>
+
+  <footer>
+    <p>Proyecto Mocha + Chai | Ciberseguridad</p>
+    <p>Miguel Ángel &amp; Óscar David — IES Azarquiel</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

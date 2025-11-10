@@ -29,7 +29,7 @@ Para ejecutar este proyecto en local necesitas:
    Abre una terminal y ejecuta:
 
    ```bash
-   git clone https://github.com/TU-USUARIO/TU-REPO.git
+   git clone https://github.com/oscardavidtorres/PPS-webtesting-ciber
    ```
    o desde el repositorio de github descargandolo como zip
 

@@ -165,3 +165,14 @@ document.getElementById("toggleVisibility").addEventListener("click", () => {
     btn.innerHTML = '<i class="fa-solid fa-eye"></i>';       // Cambia icono a ojo normal
   }
 });
+
+// Exponer funciones para que puedan ser probadas por Node.js
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    analyzePassword,
+    convertSeconds,
+    sha1,
+    checkHIBP,
+    analyzeAndDisplay
+  };
+}

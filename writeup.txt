@@ -1,0 +1,10 @@
+Pasos a seguir:
+
+
+sudo apt-get install npm
+mkdir testing
+cd tests_mocha_chai
+npm init
+npm install mocha --save
+npm install chai --save
+npm install --save-dev chai@4 

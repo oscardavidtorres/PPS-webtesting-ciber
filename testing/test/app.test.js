@@ -46,8 +46,8 @@ describe('Password Analyzer - unit tests', function () {
     // Default fetch stub (vacío) — será sobrescrito en tests específicos
     global.fetch = async () => ({ text: async () => '' });
 
-        // Cargar el módulo app.js y obtener las funciones exportadas
-    const appFunctions = require('../../app.js');
+    // Cargar el módulo app.js y obtener las funciones exportadas
+    const appFunctions = require('../../app_broken.js');
     analyzePassword = appFunctions.analyzePassword;
     convertSeconds = appFunctions.convertSeconds;
     sha1 = appFunctions.sha1;
